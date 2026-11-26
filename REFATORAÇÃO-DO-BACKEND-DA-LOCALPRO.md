@@ -1,0 +1,1 @@
+## Progresso de Refatoração do Backend da LocalPro
